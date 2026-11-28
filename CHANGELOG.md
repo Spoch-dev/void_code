@@ -2,6 +2,15 @@
 
 Cada versión empieza con un título `## X.Y.Z`; la más reciente va primero.
 
+## 0.2.10
+
+### Ctrl+clic en enlaces y rutas
+
+- Ctrl+clic en una URL (`https://…`, `www.…`) del código o de la terminal la abre en el navegador.
+- Ctrl+clic en una ruta abre el archivo en el editor, en su línea y columna si las lleva (`src/main.rs:42:5`, `Foo.cs(12,8)`). Las rutas relativas se buscan desde la carpeta del archivo (en la terminal, desde la carpeta actual de la shell) y desde la raíz del proyecto.
+- Una carpeta se abre en el explorador del sistema; un archivo de fuera del proyecto, mostrando su carpeta (nunca se ejecuta).
+- Con Ctrl pulsado, el enlace bajo el ratón se subraya y el cursor pasa a ser una mano. Donde no hay enlace (o la ruta no existe), Ctrl+clic en el código sigue yendo a la definición.
+
 ## 0.2.9
 
 ### Errores a la vista
