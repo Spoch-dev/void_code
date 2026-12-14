@@ -28,7 +28,7 @@ La copia instalada mira aquí si hay una versión nueva: 5 segundos después de 
 - Diagnósticos, autocompletado e ir a la definición con los servidores de lenguaje que tengas instalados.
 - Panel de git y vista de GitHub, con su propia sesión guardada en el llavero del sistema.
 - Vista previa de HTML, JSX y TSX junto al código, y botones para ejecutar, compilar y probar.
-- 19 temas (Ctrl+K T) y paquetes de iconos de archivo Material y Catppuccin (Ctrl+K I).
+- 19 temas (Ctrl+K T) y paquetes de iconos de archivo Void Material (preinstalado), Material y Catppuccin (Ctrl+K I).
 
 ## Atajos principales
 
@@ -54,4 +54,4 @@ Si encuentras un fallo de seguridad, no abras un issue público: avísame en pri
 
 [MIT](LICENSE) © 2026 Spoch-dev.
 
-Los iconos de archivo son de [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme) (MIT, © Material Extensions) y de [Catppuccin Icons for VSCode](https://github.com/catppuccin/vscode-icons) (MIT, © Catppuccin y thang-nm). Void Code no los incluye: los descarga al elegirlos. Los snippets por lenguaje son de [friendly-snippets](https://github.com/rafamadriz/friendly-snippets).
+Los iconos de archivo son de [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme) (MIT, © Material Extensions) y de [Catppuccin Icons for VSCode](https://github.com/catppuccin/vscode-icons) (MIT, © Catppuccin y thang-nm). Void Code no los incluye: los descarga al elegirlos. Void Material sí va incluido. Los snippets por lenguaje son de [friendly-snippets](https://github.com/rafamadriz/friendly-snippets).
