@@ -2,6 +2,22 @@
 
 Cada versión empieza con un título `## X.Y.Z`; la más reciente va primero.
 
+## 0.2.11
+
+### Void Material, preinstalado
+
+- Nuevo paquete de iconos de archivo y carpeta (Ctrl+K I): **Void Material**, en color o de un color. Las formas de Material con la paleta de Void: acentos pastel, negros de verdad y carpetas grises en pizarra con su símbolo en blanco.
+- Va dentro del ejecutable: funciona sin conexión y no descarga nada.
+- Reconoce más de 280 extensiones y casi 570 nombres de carpeta, con su versión oculta (`.config`) y plurales (`containers`, `libs`, `configs`…).
+
+### Instalador nuevo
+
+- Instalador propio (sustituye a Inno Setup), con un asistente: elige entre 47 lenguajes con búsqueda y descarga sus runtimes y servidores de lenguaje durante la instalación.
+- Void Code aplica al arrancar el entorno que deja el instalador; el desinstalador lo borra.
+
+### Lenguajes
+
+- Reconoce `.dart`, `.astro` y `.config`.
 ## 0.2.10
 
 ### Ctrl+clic en enlaces y rutas
