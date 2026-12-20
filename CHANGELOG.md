@@ -2,6 +2,26 @@
 
 Cada versión empieza con un título `## X.Y.Z`; la más reciente va primero.
 
+## 0.2.12
+
+### Árbol de archivos en segundo plano
+
+- El árbol se lee sin parar la ventana y guarda una copia en el disco: al volver a abrir un proyecto se ve enseguida y solo se releen las carpetas que cambiaron.
+- Vigila el disco: al crear, borrar o renombrar algo se relee solo esa carpeta. El archivo elegido sigue elegido.
+- Respeta `.gitignore`: las carpetas ignoradas salen atenuadas, se leen al abrirlas y no aparecen en Ctrl+P.
+- El límite sube a 10.000.000 de entradas, y Ctrl+P busca en segundo plano.
+
+### DBML
+
+- Resaltado y formato del documento (Shift+Alt+F), con nombres, tipos y ajustes en columnas.
+- Diagrama del esquema junto al código (Ctrl+Shift+V): tablas, relaciones con su cardinalidad, grupos y colores. Las tablas se arrastran y conservan su posición.
+
+### Foco y distribución con el teclado
+
+- Ctrl+flechas pasa el foco al editor o la terminal de ese lado.
+- Ctrl+Shift+flechas mueve el editor o la terminal con foco; con un solo editor, selecciona por palabras.
+- Ctrl+Alt+arrastrar (clic izquierdo) los recoloca con el ratón.
+
 ## 0.2.11
 
 ### Void Material, preinstalado
